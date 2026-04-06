@@ -1,0 +1,5 @@
+{
+  "name": "Branch Issue Tracker",
+  "description": "A sophisticated system for managing branch issues with PDF uploads and multi-level admin approval workflow.",
+  "requestFramePermissions": []
+}
